@@ -1,0 +1,10 @@
+# id|name|type|url|checksum_url|checksum_algo|notes
+debian13|Debian 13 (Trixie)|qcow2|https://cloud.debian.org/images/cloud/trixie/latest/debian-13-generic-amd64.qcow2|https://cloud.debian.org/images/cloud/trixie/latest/SHA512SUMS|sha512|Official Debian cloud image
+debian12|Debian 12 (Bookworm)|qcow2|https://cloud.debian.org/images/cloud/bookworm/latest/debian-12-generic-amd64.qcow2|https://cloud.debian.org/images/cloud/bookworm/latest/SHA512SUMS|sha512|Official Debian cloud image
+ubuntu2404|Ubuntu 24.04 LTS|qcow2|https://cloud-images.ubuntu.com/releases/noble/release/ubuntu-24.04-server-cloudimg-amd64.img|https://cloud-images.ubuntu.com/releases/noble/release/SHA256SUMS|sha256|Official Ubuntu cloud image
+ubuntu2204|Ubuntu 22.04 LTS|qcow2|https://cloud-images.ubuntu.com/releases/jammy/release/ubuntu-22.04-server-cloudimg-amd64.img|https://cloud-images.ubuntu.com/releases/jammy/release/SHA256SUMS|sha256|Official Ubuntu cloud image
+rocky9|Rocky Linux 9|qcow2|https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-GenericCloud-Base.latest.x86_64.qcow2|https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-GenericCloud-Base.latest.x86_64.qcow2.CHECKSUM|sha256|Official Rocky GenericCloud
+alma9|AlmaLinux 9|qcow2|https://repo.almalinux.org/almalinux/9/cloud/x86_64/images/AlmaLinux-9-GenericCloud-latest.x86_64.qcow2|https://repo.almalinux.org/almalinux/9/cloud/x86_64/images/CHECKSUM|sha256|Official AlmaLinux GenericCloud
+win2025|Windows Server 2025 Evaluation|iso|https://go.microsoft.com/fwlink/?linkid=2293312&clcid=0x409&culture=en-us&country=us||sha256|Microsoft Evaluation Center ISO, 180-day evaluation, download only
+win2022|Windows Server 2022 Evaluation|iso|https://go.microsoft.com/fwlink/?LinkID=2195174&clcid=0x409&culture=en-us&country=US||sha256|Microsoft Evaluation Center ISO, 180-day evaluation, download only
+win11ltsc|Windows 11 Enterprise LTSC 2024 Evaluation|iso|https://go.microsoft.com/fwlink/?linkid=2289029||sha256|Microsoft Evaluation ISO, download only
