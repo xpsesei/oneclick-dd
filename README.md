@@ -24,7 +24,7 @@ Windows 说明：官方 ISO 不能直接 raw DD 到硬盘可靠启动，所以�
 ## 用法
 
 ```bash
-git clone https://github.com/wzipip/oneclick-dd.git
+git clone https://github.com/xpsesei/oneclick-dd.git
 cd oneclick-dd
 bash dd.sh --list
 # 先看计划（不下载、不写盘）
@@ -56,3 +56,13 @@ bash dd.sh --os win2025
 - **磁盘太小**：脚本会按镜像虚拟大小拦截，Windows VHD 需 ≥ 40G 左右。
 - **想装中文 Windows**：去微软评估中心选简体中文 ISO，下载后挂载安装；
   或把官方中文 ISO 直链用 `--custom-url --format iso` 下载（仍是下载模式）。
+
+## 一键 DD 菜单（Windows 精简包）
+
+在 Linux VPS 上一条命令打开菜单，选编号 DD Windows（镜像从原站下载，本仓库不存镜像）：
+
+```bash
+wget --no-check-certificate -O dd-menu.sh https://raw.githubusercontent.com/xpsesei/oneclick-dd/main/dd-menu.sh && bash dd-menu.sh
+```
+
+只看清单：`bash dd-menu.sh --list`。整盘写入、原数据清空；装完第一件事修改 Administrator 默认密码。详见 README-dd-menu.md。
